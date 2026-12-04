@@ -29,8 +29,17 @@ const server = http.createServer((req, res) => {
   }
 
   // Prevent directory traversal
-  const safePath = path.normalize(reqPath).replace(/^(\.\.[\/\\])+/, '');
+  let safePath = path.normalize(reqPath).replace(/^(\.\.[\/\\])+/, '');
   let filePath = path.join(BASE_DIR, safePath);
+
+  // Support trailing slash on clean URLs (e.g., /salary-to-hourly-calculator/ -> salary-to-hourly-calculator.html)
+  if (safePath.length > 1 && (safePath.endsWith('/') || safePath.endsWith('\\'))) {
+    const trimmed = safePath.slice(0, -1);
+    const trimmedHtml = path.join(BASE_DIR, trimmed + '.html');
+    if (fs.existsSync(trimmedHtml)) {
+      filePath = trimmedHtml;
+    }
+  }
 
   // Clean URLs Support: If file doesn't exist directly, check with .html extension
   if (!fs.existsSync(filePath) && fs.existsSync(filePath + '.html')) {

@@ -12,6 +12,13 @@ Commeronix provides real-time foreign exchange conversions, reducing-balance loa
 - [Currency Converter](https://commeronix.com/currency-converter): Real-time foreign exchange converter supporting 40+ fiat currencies (USD, EUR, GBP, PKR, INR, CAD, AUD, JPY, CNY, etc.) with 60-second auto-refresh.
 - [Universal Unit Converter](https://commeronix.com/unit-converter): NIST-standard conversions across Length, Weight, Temperature, Area, Volume, and Speed.
 - [Loan EMI Calculator](https://commeronix.com/loan-calculator): Financial loan and mortgage amortizer calculating monthly payments (EMI), total interest payable, and yearly reducing-balance schedules.
+- [Salary to Hourly Calculator](https://commeronix.com/salary-to-hourly-calculator): Converts annual gross salary into hourly, daily, weekly, biweekly, semimonthly, and monthly pay with configurable hours, weeks, and unpaid leave.
+- [Hourly to Salary Calculator](https://commeronix.com/hourly-to-salary-calculator): Converts hourly wages into annual, monthly, biweekly, and weekly gross salary.
+- [Overtime Pay Calculator](https://commeronix.com/overtime-pay-calculator): Calculates regular pay, 1.5x/2x overtime earnings, total gross pay, and blended hourly rate.
+- [Weekly Salary Calculator](https://commeronix.com/weekly-salary-calculator): Converts weekly gross pay into hourly, daily, biweekly, monthly, and annual salary.
+- [Monthly Salary Calculator](https://commeronix.com/monthly-salary-calculator): Converts monthly salary into annual, hourly, daily, weekly, and biweekly pay.
+- [Biweekly Pay Calculator](https://commeronix.com/biweekly-pay-calculator): Converts 26-period biweekly paychecks into annual, monthly, semimonthly, and hourly pay.
+- [Salary Comparison Calculator](https://commeronix.com/salary-comparison-calculator): Compares two salaried or hourly job offers side-by-side by total annual pay and effective hourly rate.
 
 ### Media & Image Utilities
 - [Image Compressor](https://commeronix.com/image-compressor): Client-side Canvas-based image compression targeting specific file sizes with live visual quality comparison.
@@ -32,8 +39,24 @@ Commeronix provides real-time foreign exchange conversions, reducing-balance loa
 - [Random Text Generator](https://commeronix.com/random-text-generator): Cryptographically secure alphanumeric strings, UUIDs, and passwords.
 - [Reading Time Calculator](https://commeronix.com/reading-time-calculator): Estimates reading and speaking durations.
 
-### Engineering Blog & Knowledge Base
-- [Engineering Blog](https://commeronix.com/blog): In-depth technical articles on Core Web Vitals, URL permalink design, and digital color spaces.
+### Engineering & Salary Guides (16 Published Articles)
+- [Blog Directory](https://commeronix.com/blog/): All practical guides on salary conversion, loan math, Core Web Vitals, and image optimization.
+- [How to Convert Salary to Hourly Pay](https://commeronix.com/blog/how-to-convert-salary-to-hourly-pay): 2,080-hour formula, unpaid vacation adjustments, and $30k–$150k reference chart.
+- [How to Convert Hourly Wage to Annual Salary](https://commeronix.com/blog/how-to-convert-hourly-wage-to-annual-salary): $15–$75/hr annual salary conversion chart and 1.5x overtime impact.
+- [What is Commeronix? Free Online Tools](https://commeronix.com/blog/what-is-commeronix-free-online-tools): Overview of Commeronix's client-side browser architecture.
+- [How to Calculate Real Loan EMI & Amortization](https://commeronix.com/blog/how-to-calculate-real-loan-emi-amortization-schedules): Reducing-balance EMI math and yearly amortization tables.
+- [How Extra Loan Payments Reduce Interest & Tenure](https://commeronix.com/blog/how-extra-loan-payments-reduce-interest-tenure): Prepayment math and interest savings strategies.
+- [Foreign Exchange Volatility for Freelancers](https://commeronix.com/blog/foreign-exchange-volatility-real-time-currency-rates-for-freelancers): Tracking mid-market reference exchange rates.
+- [WebP vs. AVIF vs. JPEG Image Formats](https://commeronix.com/blog/webp-vs-avif-vs-jpeg-image-formats-guide): Compression ratios and browser support comparison.
+- [How to Optimize Web Images for Core Web Vitals](https://commeronix.com/blog/how-to-optimize-web-images-for-core-web-vitals): Practical LCP and payload optimization for web images.
+- [Why Website Load Speed Matters](https://commeronix.com/blog/why-website-load-speed-matters-client-side-optimization): Client-side optimization and Core Web Vitals thresholds.
+- [Complete Favicon Guide (ICO, PNG & SVG)](https://commeronix.com/blog/complete-favicon-guide-dimensions-ico-svg): Dimensions and HTML link tags for desktop and mobile.
+- [Understanding Color Models (HEX, RGB & HSL)](https://commeronix.com/blog/understanding-color-models-hex-rgb-hsl-web-design): Digital color spaces and WCAG contrast accessibility.
+- [Social Media Image Sizes Guide](https://commeronix.com/blog/social-media-image-sizes-guide): Aspect ratios (1:1, 4:5, 9:16) and pixel dimensions.
+- [Social Media Character Limits Guide](https://commeronix.com/blog/social-media-character-limits-guide): Character counts for social posts and SEO meta tags.
+- [Clean Copywriting Workflow](https://commeronix.com/blog/clean-copywriting-workflow-format-proofread-text): Formatting, deduplication, and diff proofreading steps.
+- [Clean URL Slugs & Text Optimization](https://commeronix.com/blog/the-ultimate-guide-to-url-slugs-and-text-optimization): Readable permalink design for technical SEO.
+- [Developer Guide to Base64 Data URIs](https://commeronix.com/blog/the-developer-guide-to-data-uris-reducing-http-overhead-with-base64): When to inline small icons vs. external files.
 
 ## Organization & Legal
 - [About Commeronix](https://commeronix.com/about): Mission, editorial standards, and calculation integrity.

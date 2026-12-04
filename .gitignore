@@ -23,6 +23,7 @@
 # misc
 .DS_Store
 *.pem
+/drafts/
 
 # debug
 npm-debug.log*

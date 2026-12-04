@@ -71,6 +71,7 @@ const jsFiles = [
   'assets/currency.js',
   'assets/unit.js',
   'assets/loan.js',
+  'assets/salary-suite.js',
   'server.js'
 ];
 
@@ -122,6 +123,26 @@ assert(Math.abs(mToFt - 3.28084) < 0.001, '1 meter is ~3.28084 feet');
 const kgToLb = 1 / 0.45359237;
 assert(Math.abs(kgToLb - 2.20462) < 0.001, '1 kilogram is ~2.20462 pounds');
 
+// Salary & Pay Conversion Tests
+const salaryEngine = require(path.join(rootDir, 'assets/salary-suite.js'));
+const s60k = salaryEngine.computeFromAnnual({ annualSalary: 60000, hoursPerWeek: 40, weeksPerYear: 52, unpaidWeeks: 0, daysPerWeek: 5 });
+assert(s60k.annualHours === 2080, '60k standard annual hours is 2,080');
+assert(Math.abs(s60k.hourly - 28.8461538) < 0.0001 && s60k.hourly.toFixed(2) === '28.85', '$60,000 / 2,080 hrs = $28.85/hr');
+assert(s60k.weekly.toFixed(2) === '1153.85', '$60,000 / 52 wks = $1,153.85/wk');
+assert(s60k.monthly === 5000, '$60,000 / 12 mos = $5,000.00/mo');
+assert(s60k.biweekly.toFixed(2) === '2307.69', '$60,000 / 26 = $2,307.69 biweekly');
+assert(s60k.semimonthly === 2500, '$60,000 / 24 = $2,500.00 semimonthly');
+assert(s60k.daily.toFixed(2) === '230.77', '$60,000 / 260 days = $230.77/day');
+
+const sUnpaid = salaryEngine.computeFromAnnual({ annualSalary: 60000, hoursPerWeek: 40, weeksPerYear: 52, unpaidWeeks: 2, daysPerWeek: 5 });
+assert(sUnpaid.annualHours === 2000 && sUnpaid.hourly === 30, '$60,000 with 2 unpaid weeks = $30.00/hr');
+
+const h2s = salaryEngine.computeFromHourly({ hourlyRate: 25, hoursPerWeek: 40, weeksPerYear: 52 });
+assert(h2s.annual === 52000, '$25/hr at 40 hrs/wk × 52 wks = $52,000/yr');
+
+const ot = salaryEngine.computeOvertime({ regularRate: 25, regularHours: 40, overtimeHours: 8, multiplier: 1.5 });
+assert(ot.regularPay === 1000 && ot.overtimePay === 300 && ot.totalPay === 1300, 'Overtime 40h@$25 + 8h@1.5x = $1,300');
+
 // 4. CLOUDFLARE CONFIGURATION & SITEMAP TESTS
 console.log('\n--- 4. Testing Deployment Configurations & Sitemap ---');
 assert(fs.existsSync(path.join(rootDir, '_redirects')), '_redirects file exists');
@@ -160,7 +181,14 @@ const coreTools = [
   'https://commeronix.com/about',
   'https://commeronix.com/contact',
   'https://commeronix.com/privacy-policy',
-  'https://commeronix.com/terms'
+  'https://commeronix.com/terms',
+  'https://commeronix.com/salary-to-hourly-calculator',
+  'https://commeronix.com/hourly-to-salary-calculator',
+  'https://commeronix.com/overtime-pay-calculator',
+  'https://commeronix.com/weekly-salary-calculator',
+  'https://commeronix.com/monthly-salary-calculator',
+  'https://commeronix.com/biweekly-pay-calculator',
+  'https://commeronix.com/salary-comparison-calculator'
 ];
 
 coreTools.forEach(toolUrl => {

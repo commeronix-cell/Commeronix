@@ -22,8 +22,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Free Online Tools & Web Utilities | Commeronix</title>
-  <meta name="description" content="Access fast, free online tools and client-side web utilities. Use our private calculators, converters, image optimizers, and text tools with zero server lag.">
-  <meta name="keywords" content="online tools and utilities, client side tools, convert jpg to webp online, loan emi amortization calculator, live currency exchange calculator, online text diff tool, remove duplicate lines online, text to slug generator, social media image sizes, image aspect ratio calculator, word counter, favicon generator, color picker">
+  <meta name="description" content="Free client-side online tools: salary to hourly calculator, word counter, image compressor, loan EMI calculator, currency converter, and text diff checker.">
+  <meta name="keywords" content="free online tools, salary to hourly calculator, hourly to salary calculator, overtime pay calculator, word counter, character counter, image compressor, compress image online, convert jpg to webp online, loan emi calculator, currency converter, online scientific calculator, text diff checker, background remover, unit converter">
   <meta name="author" content="Commeronix">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#2563EB">
@@ -42,7 +42,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Commeronix">
   <meta property="og:title" content="Commeronix — Online Tools &amp; Web Utilities Suite">
-  <meta property="og:description" content="Free browser-based online tools and web utilities: convert JPG to WebP online, loan EMI amortization calculator, live currency exchange calculator, text diff checker, and social media image resizer.">
+  <meta property="og:description" content="Free client-side online tools: salary to hourly calculator, word counter, image compressor, loan EMI calculator, currency converter, and text diff checker.">
   <meta property="og:url" content="https://commeronix.com/">
   <meta property="og:image" content="https://commeronix.com/assets/favicon.svg">
   <meta name="twitter:card" content="summary_large_image">
@@ -64,7 +64,27 @@
         "description": "High-performance client-side web utilities, developer tools, and precision calculators.",
         "publisher": {
           "@id": "https://commeronix.com/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://commeronix.com/?search={search_term_string}"
+          },
+          "query-input": "required name=search_term_string"
         }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://commeronix.com/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://commeronix.com/"
+          }
+        ]
       },
       {
         "@type": "Organization",
@@ -113,6 +133,7 @@
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TDLJZNQ4"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Minimal Header & Navigation -->
   <header class="site-header">
@@ -159,12 +180,16 @@
                 </div>
                 <div class="mega-menu-col">
                   <div class="mega-col-title">🧮 Financial & Math</div>
+                  <a href="/salary-to-hourly-calculator" class="mega-tool-link">Salary to Hourly Calculator</a>
+                  <a href="/hourly-to-salary-calculator" class="mega-tool-link">Hourly to Salary Calculator</a>
+                  <a href="/overtime-pay-calculator" class="mega-tool-link">Overtime Pay Calculator</a>
+                  <a href="/salary-comparison-calculator" class="mega-tool-link">Salary Comparison</a>
                   <a href="/calculator" class="mega-tool-link">Scientific Calculator</a>
                   <a href="/currency-converter" class="mega-tool-link">Live Currency Converter</a>
                   <a href="/loan-calculator" class="mega-tool-link">Loan & EMI Calculator</a>
                   <a href="/unit-converter" class="mega-tool-link">Unit Converter</a>
                   <div style="margin-top: auto; padding-top: 0.75rem; border-top: 1px solid var(--border-subtle);">
-                    <a href="/tools" style="color: var(--accent-primary); font-weight: 700; font-size: 0.85rem; text-decoration: none;">View All 19 Web Utilities →</a>
+                    <a href="/tools" style="color: var(--accent-primary); font-weight: 700; font-size: 0.85rem; text-decoration: none;">View All 26 Web Utilities →</a>
                   </div>
                 </div>
               </div>
@@ -221,14 +246,14 @@
     <a href="/terms" class="nav-link">Terms of Service</a>
   </div>
 
-  <main class="main-content">
+  <main id="main-content" class="main-content">
     <div class="container">
 
       <!-- Hero Section -->
       <section class="hero-utility-hub">
         <div class="hero-pill-badge">
           <span class="hero-pill-dot"></span>
-          <span>100% Client-Side · Zero Server Uploads · Blazing Speed</span>
+          <span>Runs Locally in Your Browser · No Sign-Up Required</span>
         </div>
 
         <h1 class="hero-hub-title">
@@ -259,9 +284,16 @@
             <a href="/currency-converter" class="popular-tool-pill">💱 Currency</a>
             <a href="/text-compare" class="popular-tool-pill">⚖️ Text Compare</a>
             <a href="/loan-calculator" class="popular-tool-pill">🏦 Loan EMI</a>
+            <a href="/salary-to-hourly-calculator" class="popular-tool-pill">💵 Salary to Hourly</a>
             <a href="/color-picker" class="popular-tool-pill">🎨 Color Picker</a>
             <a href="/text-to-slug" class="popular-tool-pill">🔗 Slug Generator</a>
             <a href="/image-resizer" class="popular-tool-pill">📐 Resizer</a>
+          </div>
+
+          <!-- Preferred Action Buttons -->
+          <div class="hero-cta-row">
+            <a href="/salary-to-hourly-calculator" class="btn btn-primary btn-lg">Open Salary to Hourly Calculator &rarr;</a>
+            <a href="/tools" class="btn btn-outline btn-lg">Browse All 26 Tools</a>
           </div>
         </div>
       </section>
@@ -521,7 +553,7 @@
           <div>
             <h2 class="hub-category-title">
               <span>🧮 Financial & Calculators</span>
-              <span class="hub-category-count">4 Precision Engines</span>
+              <span class="hub-category-count">11 Tools</span>
             </h2>
             <p class="hub-category-desc">Official mid-market forex rates, reducing-balance amortizations, and scientific math.</p>
           </div>
@@ -579,6 +611,104 @@
             </div>
             <h3 class="hub-tool-title">Unit Converter</h3>
             <p class="hub-tool-desc">High-precision conversions for Length, Weight/Mass, and Temperature with scientific notation.</p>
+            <div class="hub-tool-footer">
+              <span>Launch Tool</span>
+              <span class="hub-tool-arrow">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 20: Salary to Hourly Calculator -->
+          <a href="/salary-to-hourly-calculator" class="hub-tool-card" data-keywords="salary to hourly calculator annual salary hourly wage weekly monthly biweekly semimonthly pay converter">
+            <div class="hub-tool-header">
+              <div class="hub-tool-icon-box">💵</div>
+              <span class="hub-tool-badge">Income</span>
+            </div>
+            <h3 class="hub-tool-title">Salary to Hourly Calculator</h3>
+            <p class="hub-tool-desc">Convert annual salary into hourly, daily, weekly, biweekly, semimonthly, and monthly gross pay.</p>
+            <div class="hub-tool-footer">
+              <span>Launch Tool</span>
+              <span class="hub-tool-arrow">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 21: Hourly to Salary Calculator -->
+          <a href="/hourly-to-salary-calculator" class="hub-tool-card" data-keywords="hourly to salary calculator hourly wage annual income yearly pay converter">
+            <div class="hub-tool-header">
+              <div class="hub-tool-icon-box">⏱️</div>
+              <span class="hub-tool-badge">Income</span>
+            </div>
+            <h3 class="hub-tool-title">Hourly to Salary Calculator</h3>
+            <p class="hub-tool-desc">Convert hourly wages into annual, monthly, biweekly, and weekly gross salary.</p>
+            <div class="hub-tool-footer">
+              <span>Launch Tool</span>
+              <span class="hub-tool-arrow">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 22: Overtime Pay Calculator -->
+          <a href="/overtime-pay-calculator" class="hub-tool-card" data-keywords="overtime pay calculator time and a half double time 1.5x 2x blended hourly rate">
+            <div class="hub-tool-header">
+              <div class="hub-tool-icon-box">⚡</div>
+              <span class="hub-tool-badge">Payroll</span>
+            </div>
+            <h3 class="hub-tool-title">Overtime Pay Calculator</h3>
+            <p class="hub-tool-desc">Calculate regular pay, 1.5x or 2x overtime earnings, total pay, and blended hourly rate.</p>
+            <div class="hub-tool-footer">
+              <span>Launch Tool</span>
+              <span class="hub-tool-arrow">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 23: Weekly Salary Calculator -->
+          <a href="/weekly-salary-calculator" class="hub-tool-card" data-keywords="weekly salary calculator weekly pay annual monthly hourly">
+            <div class="hub-tool-header">
+              <div class="hub-tool-icon-box">📅</div>
+              <span class="hub-tool-badge">Income</span>
+            </div>
+            <h3 class="hub-tool-title">Weekly Salary Calculator</h3>
+            <p class="hub-tool-desc">Convert weekly gross pay into hourly, daily, biweekly, monthly, and annual salary.</p>
+            <div class="hub-tool-footer">
+              <span>Launch Tool</span>
+              <span class="hub-tool-arrow">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 24: Monthly Salary Calculator -->
+          <a href="/monthly-salary-calculator" class="hub-tool-card" data-keywords="monthly salary calculator monthly pay annual hourly biweekly">
+            <div class="hub-tool-header">
+              <div class="hub-tool-icon-box">🗓️</div>
+              <span class="hub-tool-badge">Income</span>
+            </div>
+            <h3 class="hub-tool-title">Monthly Salary Calculator</h3>
+            <p class="hub-tool-desc">Convert monthly salary into annual income, hourly wage, daily, and weekly pay.</p>
+            <div class="hub-tool-footer">
+              <span>Launch Tool</span>
+              <span class="hub-tool-arrow">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 25: Biweekly Pay Calculator -->
+          <a href="/biweekly-pay-calculator" class="hub-tool-card" data-keywords="biweekly pay calculator 26 pay periods semimonthly annual hourly">
+            <div class="hub-tool-header">
+              <div class="hub-tool-icon-box">💳</div>
+              <span class="hub-tool-badge">Payroll</span>
+            </div>
+            <h3 class="hub-tool-title">Biweekly Pay Calculator</h3>
+            <p class="hub-tool-desc">Convert a 26-period biweekly paycheck into annual, monthly, semimonthly, and hourly pay.</p>
+            <div class="hub-tool-footer">
+              <span>Launch Tool</span>
+              <span class="hub-tool-arrow">→</span>
+            </div>
+          </a>
+
+          <!-- Tool 26: Salary Comparison Calculator -->
+          <a href="/salary-comparison-calculator" class="hub-tool-card" data-keywords="salary comparison calculator compare job offers hourly vs salary bonus">
+            <div class="hub-tool-header">
+              <div class="hub-tool-icon-box">⚖️</div>
+              <span class="hub-tool-badge">Compare</span>
+            </div>
+            <h3 class="hub-tool-title">Salary Comparison Calculator</h3>
+            <p class="hub-tool-desc">Compare two job offers side-by-side by total annual pay and effective hourly rate.</p>
             <div class="hub-tool-footer">
               <span>Launch Tool</span>
               <span class="hub-tool-arrow">→</span>
@@ -670,7 +800,7 @@
                   <span class="badge-cobalt">Technical SEO</span>
                   <span>⏱️ 6 min read</span>
                 </div>
-                <h3 class="blog-card-title">The Ultimate Guide to URL Slugs and Text Optimization</h3>
+                <h3 class="blog-card-title">A Complete Guide to URL Slugs and Text Optimization</h3>
                 <p class="blog-card-snippet">Master permalink structure, stop-word elimination, and hyphenation to boost organic search rankings.</p>
                 <div class="blog-card-footer">
                   <span>By Commeronix SEO</span>

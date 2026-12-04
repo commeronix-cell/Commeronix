@@ -7,20 +7,33 @@
   <meta name="description" content="Compress JPG, PNG, and WebP images online without server uploads. Reduce image file sizes by up to 80% to boost Core Web Vitals and website page speed.">
   <meta name="keywords" content="image compressor, compress image online, reduce image size, webp compressor, jpeg compression, core web vitals image optimization">
   <meta name="theme-color" content="#2563eb">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://commeronix.com/image-compressor">
 
   <!-- Schema.org WebApplication -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Commeronix Client-Side Image Compressor",
-    "url": "https://commeronix.com/image-compressor",
-    "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "All",
-    "browserRequirements": "Requires HTML5 Canvas & JavaScript",
-    "description": "High-speed in-browser image compression ensuring 100% privacy and zero server uploads.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://commeronix.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Image & Media", "item": "https://commeronix.com/tools" },
+          { "@type": "ListItem", "position": 3, "name": "Image Compressor", "item": "https://commeronix.com/image-compressor" }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Commeronix Client-Side Image Compressor",
+        "url": "https://commeronix.com/image-compressor",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires HTML5 Canvas & JavaScript",
+        "description": "High-speed in-browser image compression ensuring 100% privacy and zero server uploads.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    ]
   }
   </script>
 
@@ -90,10 +103,14 @@
   <meta property="og:image" content="https://commeronix.com/assets/favicon.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@commeronix">
+  <meta name="twitter:title" content="Image Compressor — Compress JPG, PNG & WebP | Commeronix">
+  <meta name="twitter:description" content="Compress JPG, PNG, and WebP images online without server uploads. Reduce image file sizes by up to 80% to boost Core Web Vitals and website page speed.">
+  <meta name="twitter:image" content="https://commeronix.com/assets/favicon.svg">
 </head>
 <body>
 
     <!-- Site Header & Navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header">
     <div class="container">
       <nav class="navbar" aria-label="Main Navigation">
@@ -193,7 +210,7 @@
     <a href="/terms" class="nav-link">Terms of Service</a>
   </div>
 
-  <main class="main-content">
+  <main id="main-content" class="main-content">
     <div class="container">
       
       <div class="tool-header">
@@ -254,7 +271,7 @@
           <div class="img-box">
             <h4 style="font-size: 0.95rem; margin-bottom: 0.75rem;">Original Image</h4>
             <div class="img-frame">
-              <img id="img-orig-preview" alt="Original Upload Preview">
+              <img id="img-orig-preview" width="400" height="280" alt="Original Upload Preview">
             </div>
             <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: auto;">
               Size: <strong id="val-orig-size" style="font-family: var(--font-mono);">-</strong> | Dimensions: <span id="val-orig-dims" style="font-family: var(--font-mono);">-</span>
@@ -264,7 +281,7 @@
           <div class="img-box" style="border-color: var(--border-highlight);">
             <h4 style="font-size: 0.95rem; margin-bottom: 0.75rem; color: var(--accent-primary);">Compressed Output</h4>
             <div class="img-frame">
-              <img id="img-comp-preview" alt="Compressed Output Preview">
+              <img id="img-comp-preview" width="400" height="280" alt="Compressed Output Preview">
             </div>
             <div style="font-size: 0.85rem; color: var(--text-secondary); margin-top: auto;">
               Size: <strong id="val-comp-size" style="font-family: var(--font-mono); color: var(--accent-lime);">-</strong> | Dimensions: <span id="val-comp-dims" style="font-family: var(--font-mono);">-</span>

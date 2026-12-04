@@ -108,7 +108,28 @@
 
 ---
 
-## 6. Official Contact & Support
+## 6. Salary & Pay Conversion Suite
+- **Primary Tool**: https://commeronix.com/salary-to-hourly-calculator
+- **Related Tools**:
+  - https://commeronix.com/hourly-to-salary-calculator
+  - https://commeronix.com/overtime-pay-calculator
+  - https://commeronix.com/weekly-salary-calculator
+  - https://commeronix.com/monthly-salary-calculator
+  - https://commeronix.com/biweekly-pay-calculator
+  - https://commeronix.com/salary-comparison-calculator
+- **Formulas (Gross Pay Before Taxes & Deductions)**:
+  - `Effective Weeks = Working Weeks per Year - Unpaid Vacation Weeks`
+  - `Annual Working Hours = Hours per Week * Effective Weeks`
+  - `Hourly Rate = Annual Salary / Annual Working Hours`
+  - `Weekly Pay = Annual Salary / Effective Weeks`
+  - `Daily Pay = Annual Salary / (Effective Weeks * Working Days per Week)`
+  - `Biweekly Pay = Annual Salary / 26`
+  - `Semimonthly Pay = Annual Salary / 24`
+  - `Monthly Pay = Annual Salary / 12`
+
+---
+
+## 7. Official Contact & Support
 - **Support & Feedback Email**: commeronix@gmail.com
 - **Website**: https://commeronix.com/
 - **Copyright**: © 2026 Commeronix. All rights reserved.

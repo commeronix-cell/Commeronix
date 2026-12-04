@@ -7,6 +7,7 @@
   <meta name="description" content="Convert images into Base64 data URIs, HTML <img> tags, and CSS code online. Fast client-side encoding with instant clipboard copy and drag-and-drop support.">
   <meta name="keywords" content="image to base64, data uri converter, base64 encoder, inline image, css background data uri, html img base64">
   <meta name="theme-color" content="#2563eb">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://commeronix.com/image-to-base64">
 
     <!-- Schema.org Structured Data: BreadcrumbList, WebApplication, FAQPage -->
@@ -113,10 +114,14 @@
   <meta property="og:image" content="https://commeronix.com/assets/favicon.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@commeronix">
+  <meta name="twitter:title" content="Image to Base64 Converter — Data URI Generator | Commeronix">
+  <meta name="twitter:description" content="Convert images into Base64 data URIs, HTML <img> tags, and CSS code online. Fast client-side encoding with instant clipboard copy and drag-and-drop support.">
+  <meta name="twitter:image" content="https://commeronix.com/assets/favicon.svg">
 </head>
 <body>
 
     <!-- Site Header & Navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header">
     <div class="container">
       <nav class="navbar" aria-label="Main Navigation">
@@ -216,7 +221,7 @@
     <a href="/terms" class="nav-link">Terms of Service</a>
   </div>
 
-  <main class="main-content">
+  <main id="main-content" class="main-content">
     <div class="container">
       
       <div class="tool-header">
@@ -242,7 +247,7 @@
           <!-- Image Info Bar -->
           <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; background: var(--bg-main); padding: 1rem 1.25rem; border-radius: var(--radius-lg); border: 1px solid var(--border-subtle); margin-bottom: 1.5rem;">
             <div style="display: flex; align-items: center; gap: 1rem;">
-              <img id="thumb-preview" style="width: 48px; height: 48px; object-fit: contain; border-radius: var(--radius-sm); background: rgba(0,0,0,0.05);" alt="Thumbnail">
+              <img id="thumb-preview" width="48" height="48" style="width: 48px; height: 48px; object-fit: contain; border-radius: var(--radius-sm); background: rgba(0,0,0,0.05);" alt="Thumbnail">
               <div>
                 <strong id="file-name" style="font-size: 0.95rem; color: var(--text-primary); display: block;">image.png</strong>
                 <span id="file-stats" style="font-size: 0.82rem; color: var(--text-muted); font-family: var(--font-mono);">0 KB | 0 chars</span>

@@ -1,0 +1,10 @@
+/* TEAM */
+Platform: Commeronix Web Utilities
+Contact: commeronix [at] gmail.com
+Site: https://commeronix.com/
+
+/* SITE */
+Standards: HTML5, CSS3, ES6+ JavaScript, WCAG 2.2 AA
+Architecture: Zero-Framework Client-Side Static Web App
+Hosting: Cloudflare Pages
+Last Update: 2026-12-04

@@ -6,8 +6,9 @@
   <title>Complete Favicon Size & Setup Guide (ICO & SVG) | Commeronix</title>
   <meta name="description" content="The definitive favicon setup guide: standard pixel dimensions (16x16, 32x32, 180x180), multi-resolution ICO, Apple Touch Icons, and SVG dark mode themes.">
   <meta name="keywords" content="favicon size guide, standard favicon dimensions, apple touch icon sizes, favicon ico vs png vs svg, generate favicon from image, favicon generator">
-  <meta name="author" content="Samuel O. and Michael Blake">
+  <meta name="author" content="Maya Lin">
   <meta name="theme-color" content="#2563eb">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://commeronix.com/blog/complete-favicon-guide-dimensions-ico-svg">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="manifest" href="/manifest.json">
@@ -15,76 +16,84 @@
   <!-- Schema.org BlogPosting, BreadcrumbList & FAQPage -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BlogPosting",
-        "headline": "The Complete Favicon Implementation Guide: Standard Dimensions, SVG, and ICO Packages",
-        "description": "Comprehensive frontend engineering guide on favicon specifications, desktop browser tabs, iOS Apple Touch icons, Android PWA manifests, and Google mobile search results.",
-        "author": [
-          {
-            "@type": "Person",
-            "name": "Samuel O.",
-            "url": "https://commeronix.com/about"
-          },
-          {
-            "@type": "Person",
-            "name": "Michael Blake",
-            "url": "https://commeronix.com/about"
-          }
-        ],
-        "publisher": {
-          "@type": "Organization",
-          "name": "Commeronix",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://commeronix.com/assets/favicon.svg"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "The Complete Favicon Implementation Guide: Standard Dimensions, SVG, and ICO Packages",
+      "description": "Comprehensive frontend engineering guide on favicon specifications, desktop browser tabs, iOS Apple Touch icons, Android PWA manifests, and Google mobile search results.",
+      "author": {
+        "@type": "Person",
+        "name": "Maya Lin",
+        "url": "https://commeronix.com/about"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Commeronix",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://commeronix.com/assets/favicon.svg"
+        }
+      },
+      "datePublished": "2026-11-04",
+      "dateModified": "2026-11-04",
+      "image": "https://commeronix.com/assets/blog/cover-favicon-guide.svg",
+      "mainEntityOfPage": "https://commeronix.com/blog/complete-favicon-guide-dimensions-ico-svg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://commeronix.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://commeronix.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Complete Favicon Guide",
+          "item": "https://commeronix.com/blog/complete-favicon-guide-dimensions-ico-svg"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the standard favicon sizes for modern websites in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The minimal standard favicon suite requires: a 16x16 and 32x32 multi-resolution favicon.ico, an SVG icon for modern dark/light mode switching, a 180x180 PNG for Apple Touch devices, and 192x192 and 512x512 PNGs for the Android web app manifest."
           }
         },
-        "datePublished": "2026-11-04",
-        "dateModified": "2026-11-04",
-        "image": "https://commeronix.com/assets/blog/cover-favicon-guide.svg",
-        "mainEntityOfPage": "https://commeronix.com/blog/complete-favicon-guide-dimensions-ico-svg"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://commeronix.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://commeronix.com/blog/" },
-          { "@type": "ListItem", "position": 3, "name": "Complete Favicon Guide", "item": "https://commeronix.com/blog/complete-favicon-guide-dimensions-ico-svg" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What are the standard favicon sizes for modern websites in 2026?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The minimal standard favicon suite requires: a 16x16 and 32x32 multi-resolution favicon.ico, an SVG icon for modern dark/light mode switching, a 180x180 PNG for Apple Touch devices, and 192x192 and 512x512 PNGs for the Android web app manifest."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Why is my new favicon not updating in Google Chrome?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Browsers aggressively cache favicons to preserve network bandwidth. To force an update, append a version query string to your HTML tag (e.g., favicon.ico?v=2) or clear your local favicon cache."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are Google's favicon guidelines for mobile search results?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Google requires favicons to be square, at least 48x48 pixels (or multiples thereof like 96x96 or 144x144), and must remain publicly accessible to Googlebot-Image."
-            }
+        {
+          "@type": "Question",
+          "name": "Why is my new favicon not updating in Google Chrome?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Browsers aggressively cache favicons to preserve network bandwidth. To force an update, append a version query string to your HTML tag (e.g., favicon.ico?v=2) or clear your local favicon cache."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "What are Google's favicon guidelines for mobile search results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google requires favicons to be square, at least 48x48 pixels (or multiples thereof like 96x96 or 144x144), and must remain publicly accessible to Googlebot-Image."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <script>
@@ -109,10 +118,14 @@
   <meta property="og:image" content="https://commeronix.com/assets/blog/cover-favicon-guide.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@commeronix">
+  <meta name="twitter:title" content="Complete Favicon Size & Setup Guide (ICO & SVG) | Commeronix">
+  <meta name="twitter:description" content="The definitive favicon setup guide: standard pixel dimensions (16x16, 32x32, 180x180), multi-resolution ICO, Apple Touch Icons, and SVG dark mode themes.">
+  <meta name="twitter:image" content="https://commeronix.com/assets/blog/cover-favicon-guide.svg">
 </head>
 <body>
 
   <!-- Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header">
     <div class="container">
       <nav class="navbar" aria-label="Main Navigation">
@@ -205,7 +218,7 @@
     <a href="/about" class="nav-link">About Us</a>
   </div>
 
-  <main class="main-content">
+  <main id="main-content" class="main-content">
     <div class="container">
       
       <article class="article-container">
@@ -216,13 +229,15 @@
           </div>
           <span class="badge-lime">Frontend Architecture</span>
           <h1 class="article-title">The Complete Favicon Implementation Guide: Standard Dimensions, SVG, and ICO Packages</h1>
+        <div class="author-byline">
+          <img src="/assets/authors/maya-lin.svg" alt="Maya Lin" width="44" height="44" class="author-avatar">
+          <div class="author-meta">
+            <span class="author-name">Maya Lin</span>
+            <span class="author-role">Web Performance & Media Writer</span>
+          </div>
+        </div>
           
           <div class="article-meta-bar">
-            <div class="article-author-pill">
-              <div class="article-author-avatar">SO</div>
-              <span>By Samuel O. and Michael Blake</span>
-            </div>
-            <span>•</span>
             <span>Published: November 4, 2026</span>
             <span>•</span>
             <span>⏱️ 6 min read (1,380 words)</span>
@@ -250,7 +265,7 @@
         <section class="article-body">
           
           <p class="article-lead">
-            In modern frontend engineering, a missing or broken favicon causes redundant <code>404 Not Found</code> console errors on every HTTP page request, damages user trust across browser tabs, and depresses click-through rates (CTR) on Google mobile search result pages.
+            In modern frontend engineering, a missing or broken <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel#icon" target="_blank" rel="noopener noreferrer">favicon</a> causes redundant <code>404 Not Found</code> console errors on every HTTP page request, damages user trust across browser tabs, and depresses click-through rates (CTR) on Google mobile search result pages.
           </p>
 
           <h2 id="dimension-matrix">1. Complete Favicon Dimension &amp; Format Standards Matrix</h2>
@@ -386,6 +401,15 @@
 
         </section>
 
+      
+        <section id="references-and-links" class="card" style="padding: 1.5rem; margin-top: 2.5rem; border-top: 3px solid var(--accent-primary);">
+          <h2 style="font-size: 1.2rem; margin-top: 0;">Related Tools &amp; Guides on Commeronix</h2>
+          <ul style="margin: 0.75rem 0 0; padding-left: 1.25rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.5rem 1.5rem;">
+            <li><a href="/favicon-generator">Favicon Generator</a></li>
+            <li><a href="/image-resizer">Image Resizer</a></li>
+            <li><a href="/blog/the-developer-guide-to-data-uris-reducing-http-overhead-with-base64">Base64 Data URIs Guide</a></li>
+          </ul>
+        </section>
       </article>
 
     </div>

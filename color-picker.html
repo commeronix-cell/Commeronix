@@ -7,20 +7,33 @@
   <meta name="description" content="Interactive color picker and color code converter. Convert between HEX, RGB, HSL, and CMYK, generate harmonic palettes, and check WCAG contrast ratios.">
   <meta name="keywords" content="color picker, hex to rgb, rgb to hsl, cmyk converter, color palette generator, wcag contrast checker">
   <meta name="theme-color" content="#2563eb">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://commeronix.com/color-picker">
 
   <!-- Schema.org WebApplication -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Commeronix Color Picker & Converter",
-    "url": "https://commeronix.com/color-picker",
-    "applicationCategory": "DesignApplication",
-    "operatingSystem": "All",
-    "browserRequirements": "Requires JavaScript",
-    "description": "Convert HEX, RGB, HSL, and CMYK color codes with harmonic palettes and WCAG accessibility testing.",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://commeronix.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Image & Media", "item": "https://commeronix.com/tools" },
+          { "@type": "ListItem", "position": 3, "name": "Color Picker & Converter", "item": "https://commeronix.com/color-picker" }
+        ]
+      },
+      {
+        "@type": "WebApplication",
+        "name": "Commeronix Color Picker & Converter",
+        "url": "https://commeronix.com/color-picker",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript",
+        "description": "Convert HEX, RGB, HSL, and CMYK color codes with harmonic palettes and WCAG accessibility testing.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    ]
   }
   </script>
 
@@ -97,10 +110,14 @@
   <meta property="og:image" content="https://commeronix.com/assets/favicon.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@commeronix">
+  <meta name="twitter:title" content="Color Picker Online — HEX, RGB & HSL Converter | Commeronix">
+  <meta name="twitter:description" content="Interactive color picker and color code converter. Convert between HEX, RGB, HSL, and CMYK, generate harmonic palettes, and check WCAG contrast ratios.">
+  <meta name="twitter:image" content="https://commeronix.com/assets/favicon.svg">
 </head>
 <body>
 
     <!-- Site Header & Navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header">
     <div class="container">
       <nav class="navbar" aria-label="Main Navigation">
@@ -200,7 +217,7 @@
     <a href="/terms" class="nav-link">Terms of Service</a>
   </div>
 
-  <main class="main-content">
+  <main id="main-content" class="main-content">
     <div class="container">
       
       <div class="tool-header">

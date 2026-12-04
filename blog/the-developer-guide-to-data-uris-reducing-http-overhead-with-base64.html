@@ -6,8 +6,9 @@
   <title>Developer's Guide to Base64 Data URIs | Commeronix</title>
   <meta name="description" content="Master Base64 Data URIs in modern web architecture. Learn when to inline graphics into HTML/CSS to eliminate HTTP requests and when to serve external files.">
   <meta name="keywords" content="image to base64, data uri, inline images, http overhead, web performance optimization, base64 encoder">
-  <meta name="author" content="Samuel O. and Michael Blake">
+  <meta name="author" content="Maya Lin">
   <meta name="theme-color" content="#2563eb">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://commeronix.com/blog/the-developer-guide-to-data-uris-reducing-http-overhead-with-base64">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
@@ -18,46 +19,75 @@
   <!-- Schema.org BlogPosting & FAQPage -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BlogPosting",
-        "headline": "The Developer's Guide to Data URIs: Reducing HTTP Overhead with Base64 Encoding",
-        "description": "Master Base64 Data URIs in modern web architecture. Learn when to inline images into HTML/CSS to eliminate HTTP round-trips and when to serve external files.",
-        "author": [
-          {
-            "@type": "Person",
-            "name": "Samuel O.",
-            "url": "https://commeronix.com/about"
-          },
-          {
-            "@type": "Person",
-            "name": "Michael Blake",
-            "url": "https://commeronix.com/about"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "The Developer's Guide to Data URIs: Reducing HTTP Overhead with Base64 Encoding",
+      "description": "Master Base64 Data URIs in modern web architecture. Learn when to inline images into HTML/CSS to eliminate HTTP round-trips and when to serve external files.",
+      "author": {
+        "@type": "Person",
+        "name": "Maya Lin",
+        "url": "https://commeronix.com/about"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Commeronix",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://commeronix.com/assets/favicon.svg"
+        }
+      },
+      "datePublished": "2026-10-31",
+      "dateModified": "2026-10-31",
+      "mainEntityOfPage": "https://commeronix.com/blog/the-developer-guide-to-data-uris-reducing-http-overhead-with-base64"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://commeronix.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://commeronix.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Developer's Guide to Data URIs: Reducing HTTP Overhead with Base64 Encoding",
+          "item": "https://commeronix.com/blog/the-developer-guide-to-data-uris-reducing-http-overhead-with-base64"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Base64 encoding increase image file size?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Base64 encoding expands raw binary data by approximately 33% due to its 6-bit to 8-bit ASCII representation."
           }
-        ],
-        "publisher": { "@type": "Organization", "name": "Commeronix", "logo": { "@type": "ImageObject", "url": "https://commeronix.com/assets/favicon.svg" } },
-        "datePublished": "2026-10-31",
-        "dateModified": "2026-10-31",
-        "mainEntityOfPage": "https://commeronix.com/blog/the-developer-guide-to-data-uris-reducing-http-overhead-with-base64"
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://commeronix.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://commeronix.com/blog/" },
-          { "@type": "ListItem", "position": 3, "name": "The Developer's Guide to Data URIs: Reducing HTTP Overhead with Base64 Encoding", "item": "https://commeronix.com/blog/the-developer-guide-to-data-uris-reducing-http-overhead-with-base64" }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-{ "@type": "Question", "name": "Does Base64 encoding increase image file size?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, Base64 encoding expands raw binary data by approximately 33% due to its 6-bit to 8-bit ASCII representation." } },
-{ "@type": "Question", "name": "When is it best to use Base64 Data URIs?", "acceptedAnswer": { "@type": "Answer", "text": "Data URIs are ideal for critical above-the-fold UI icons, splash logos, and small graphics under 3 KB where saving an HTTP request latency cycle provides a net performance gain." } }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "When is it best to use Base64 Data URIs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data URIs are ideal for critical above-the-fold UI icons, splash logos, and small graphics under 3 KB where saving an HTTP request latency cycle provides a net performance gain."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <script>
@@ -82,10 +112,14 @@
   <meta property="og:image" content="https://commeronix.com/assets/blog/cover-data-uris.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@commeronix">
+  <meta name="twitter:title" content="Developer">
+  <meta name="twitter:description" content="Master Base64 Data URIs in modern web architecture. Learn when to inline graphics into HTML/CSS to eliminate HTTP requests and when to serve external files.">
+  <meta name="twitter:image" content="https://commeronix.com/assets/blog/cover-data-uris.svg">
 </head>
 <body>
 
   <!-- Header -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
   <header class="site-header">
     <div class="container">
       <nav class="navbar" aria-label="Main Navigation">
@@ -123,7 +157,7 @@
     </div>
   </header>
 
-  <main class="main-content">
+  <main id="main-content" class="main-content">
     <div class="container">
       <article class="article-container">
         <header class="article-header">
@@ -132,12 +166,14 @@
           </div>
           <span class="badge-lime">Web Performance</span>
           <h1 class="article-title">The Developer's Guide to Data URIs: Reducing HTTP Overhead with Base64 Encoding</h1>
+        <div class="author-byline">
+          <img src="/assets/authors/maya-lin.svg" alt="Maya Lin" width="44" height="44" class="author-avatar">
+          <div class="author-meta">
+            <span class="author-name">Maya Lin</span>
+            <span class="author-role">Web Performance & Media Writer</span>
+          </div>
+        </div>
           <div class="article-meta-bar">
-            <div class="article-author-pill">
-              <div class="article-author-avatar">SO</div>
-              <span>By Samuel O. and Michael Blake</span>
-            </div>
-            <span>•</span>
             <span>Published: October 31, 2026</span>
             <span>•</span>
             <span>⏱️ 7 min read (1,240 words)</span>
@@ -150,7 +186,7 @@
         </div>
 
         <div class="article-body">
-          <p class="article-callout">Every external resource referenced in an HTML or CSS document requires a discrete DNS lookup, TCP handshake, TLS negotiation, and HTTP request. In high-performance web engineering, inlining critical micro-assets as Base64 Data URIs is a battle-tested strategy for eliminating latency.</p>
+          <p class="article-callout">Every external resource referenced in an HTML or CSS document requires a discrete DNS lookup, TCP handshake, TLS negotiation, and HTTP request. In high-performance web engineering, inlining critical micro-assets as <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URLs" target="_blank" rel="noopener noreferrer">Base64</a> Data URIs is a battle-tested strategy for eliminating latency.</p>
           <h2>Understanding the Mechanics of Base64 Encoding</h2>
 <p>Base64 is a binary-to-text encoding scheme that translates raw 8-bit binary data into an ASCII string composed of 64 printable characters (A-Z, a-z, 0-9, +, and /). By prefixing the string with an RFC 2397 Data URI scheme (such as <code>data:image/png;base64,...</code>), web browsers can decode and render media directly from the stylesheet without initiating an external network request.</p>
 <h2>The 33% Byte Overhead Trade-Off</h2>
@@ -173,6 +209,15 @@
 
           </div>
         </div>
+      
+        <section id="references-and-links" class="card" style="padding: 1.5rem; margin-top: 2.5rem; border-top: 3px solid var(--accent-primary);">
+          <h2 style="font-size: 1.2rem; margin-top: 0;">Related Tools &amp; Guides on Commeronix</h2>
+          <ul style="margin: 0.75rem 0 0; padding-left: 1.25rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.5rem 1.5rem;">
+            <li><a href="/image-to-base64">Image to Base64 Encoder</a></li>
+            <li><a href="/image-compressor">Image Compressor</a></li>
+            <li><a href="/blog/why-website-load-speed-matters-client-side-optimization">Why Website Load Speed Matters</a></li>
+          </ul>
+        </section>
       </article>
     </div>
   </main>

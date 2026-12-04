@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" fill="none">
+  <rect width="1200" height="675" fill="#F8FAFC"/>
+  <rect x="28" y="28" width="1144" height="619" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="80" y="145" width="175" height="32" rx="6" fill="#EFF6FF"/>
+  <text x="96" y="166" fill="#2563EB" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">PAY BREAKDOWN</text>
+  <text x="80" y="245" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">$60,000 a Year Hourly</text>
+  <foreignObject x="80" y="275" width="540" height="140">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 22px; line-height: 1.5; color: #475569;">
+      Full hourly, daily, weekly, biweekly, and monthly pay for $60k/year.
+    </div>
+  </foreignObject>
+  <text x="80" y="575" fill="#64748B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="600">commeronix.com</text>
+  <rect x="690" y="155" width="430" height="365" rx="14" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="730" y="200" width="350" height="82" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="905" y="250" text-anchor="middle" fill="#0F172A" font-family="monospace" font-size="26" font-weight="700">$60,000 / yr</text>
+  <path d="M 905 294 L 905 322 M 895 312 L 905 322 L 915 312" stroke="#2563EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="730" y="334" width="350" height="86" rx="10" fill="#0F172A"/>
+  <text x="905" y="388" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="28" font-weight="700">$28.85 / hr</text>
+  <text x="905" y="472" text-anchor="middle" fill="#475569" font-family="system-ui, sans-serif" font-size="15">$30.00/hr on a 50-week schedule</text>
+</svg>

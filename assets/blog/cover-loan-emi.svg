@@ -3,7 +3,7 @@
   <rect x="28" y="28" width="1144" height="619" rx="18" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
   <rect x="80" y="145" width="170" height="32" rx="6" fill="#EFF6FF"/>
   <text x="96" y="166" fill="#2563EB" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">PERSONAL FINANCE</text>
-  <text x="80" y="245" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Loan EMI & Amortization</text>
+  <text x="80" y="245" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" letter-spacing="-0.8">Loan EMI &amp; Amortization</text>
   <foreignObject x="80" y="275" width="540" height="140">
     <div xmlns="http://www.w3.org/1999/xhtml" style="font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 22px; line-height: 1.5; color: #475569;">
       How reducing-balance interest and principal payments shift over time.
